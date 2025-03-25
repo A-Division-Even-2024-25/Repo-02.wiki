@@ -17,6 +17,7 @@
 
 
 # B. Function Tree
+![]("C:\Users\KAVYA\Desktop\WhatsApp Image 2025-03-25 at 19.42.29_a59c8bb0.jpg")
                
 
 # C. Morphological chart
