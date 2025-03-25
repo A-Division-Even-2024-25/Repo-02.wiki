@@ -9,13 +9,16 @@
 | Cost | 5 |
 
 ## B. Pugh chart
-| Objectives | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |
-|------------|-----------|-----------|-----------|-----------|-----------|
+| Objectives | Weights | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |
+|------------|-----------|-----------|-----------|-----------|-----------|---------|
 | Safety | 8 | - | + | 0 | Datum | - |
 | Portability | 7 | - | + | + | Datum | + |
 | Stamping Accuracy | 9 | 0 | + | - | Datum | - |
 | Durability | 7 | + | + | - | Datum | - |
 | Cost | 5 | + | + | + | Datum | + |
+|score(+)| | 12 | 22 | 12 | 0 | 12 |
+|Score(-)| | 15 | -5 | 16 | 0 | 24 |
+|Total| | -3 | 17 | -4 | 0 | -12 |
  
 
 ## C. Justifications
