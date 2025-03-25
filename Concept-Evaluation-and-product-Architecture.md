@@ -1,15 +1,29 @@
 
-## A. Pugh chart
+## A. Weightage of objectives
+| Objectives | Weights |
+|----------|---------|
+| Safety | 8 |
+| Portability | 7 |
+| Stamping Accuracy | 9 |
+| Durability | 7 |
+| Cost | 5 |
+
+## B. Pugh chart
+| Objectives | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |
+|------------|-----------|-----------|-----------|-----------|-----------|
+| Safety | 8 | - | + | 0 | Datum | - |
+| Portability | 7 | - | + | + | Datum | + |
+| Stamping Accuracy | 9 | 0 | + | - | Datum | - |
+| Durability | 7 | + | + | - | Datum | - |
+| Cost | 5 | + | + | + | Datum | + |
+ 
+
+## C. Justifications
 
 
 
-
-## B. Justifications
-
-
-
-## C. Selected design 
+## D. Selected design 
 
 ![b4c92619-eef7-4487-9df2-ec0344620ceb](https://github.com/user-attachments/assets/07a95003-c122-4fc2-8397-2622e3044cdc)
 
-## D. Product architecture
+## E. Product architecture
