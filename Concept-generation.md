@@ -17,18 +17,14 @@
 
 
 # B. Function Tree
+![WhatsApp Image 2025-03-25 at 19 42 29_7f66778c](https://github.com/user-attachments/assets/f885365f-cf8d-4077-aeaf-37f66a055909)
 
                
 
 # C. Morphological chart
 
 ![Morphological Chart](https://media-hosting.imagekit.io//beb97833042e4be8/Screenshot%202025-03-25%20171217.png?Expires=1837510135&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=jZ7H~GYNqyREUDUHrL3YsqHNanyNQdEA68564Epzvz9pnZQs9ZlHb1O499vcXXlf6fBu7-bE0dzzf~x1PG~prFJ05EOaZFSsoiWGOWt-C-RCHI5cxgrOmm5HZ~~Fz~h0f6X5ZsI-ghb62DNbl2VTC~povMlKnXfCv40CCuUYROKEOOMPv0oTgHcy0hhafjF~gh76slZKLvVotJTcYYVH1nxOo2uSciY2k7SzrwDlJYEMYplyCKUgGj4rCGuiVxja9ns3XQ30pTbI7o7evBQG0gYcwF4DRxhH7c8JCOhmdAIBdlL6sGmXwgs6cAp7vP7kG3EoTE-LkEMzOJUy5U0CfA__)
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
-
-<!-
 
 # D. Generated concepts
 
