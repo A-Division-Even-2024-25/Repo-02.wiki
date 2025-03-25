@@ -25,6 +25,6 @@
 | 6          | Holding the stamp       | Clamp             | Screw clamp      |                     |                      |
 | 7          | Stamp movement          | Stepper motor     | DC motor         | Servo motor         | Pneumatic actuators  |
 
+#Function Tree
 
-
-![Function Tree](C:\Users\aymoh\OneDrive\Pictures\Screenshots\Screenshot 2025-03-24 234049.png)
+![Function Tree](https://media-hosting.imagekit.io//ede7d263c2ba4f00/Screenshot%202025-03-25%20170130.png?Expires=1837509885&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=e-zjpSwspairtmIVK2vOdwobkfl68qDJP2aDcJli~K8Wla9guyxuQVrjHsmPZMsGMXHRFNPCaXHQdKm-Cmj7yQub0zwWx2AxLFJNOuPV46EIRQK4vHrpp330IwpDF8UZOTlWApVOwIkKVC4qu8lHJ~LjMDcX9zZf7xBZEKZEFUa-YzTR0JlCc7AoWK4CGGeH-wB-RuBmUbwI8Xgx~nRsl7lhw5c9JzHkcAWdZUFiEv91g40bqLtrSYC91jzAAf-32rtQAcRgdu3A5J8lrVl8~lh18AeJ5evXQfq8X0Bb6huYt-TnCsyzoVvcHXJ1ZUOTlGDhPNv69v~pN-vual61Uw__)
