@@ -23,3 +23,7 @@
 | 5          | Sensing                 | Infrared sensor   | Proximity sensor | Ultrasonic sensors  | Photoelectric sensor |
 | 6          | Holding the stamp       | Clamp             | Screw clamp      |                     |                      |
 | 7          | Stamp movement          | Stepper motor     | DC motor         | Servo motor         | Pneumatic actuators  |
+
+
+
+[Function Tree](C:\Users\aymoh\OneDrive\Pictures\Screenshots\Screenshot 2025-03-24 234049.png)
