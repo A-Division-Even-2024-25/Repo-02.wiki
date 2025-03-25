@@ -2,5 +2,5 @@
 |1|Ayaan Mohsin|111|
 |2|Navya Shastry|137|
 |3|Siddhalingesh Halyal|164|
-|4|Kavya Purjar|166|
+|4|Kavya Pujar|166|
 |5|Appu S Patil|167|
