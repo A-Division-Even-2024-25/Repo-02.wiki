@@ -34,11 +34,11 @@
 
 # D. Generated concepts
 
-Concept 1:
+Design 1:
 
-Concept 2:
+Design 2:
 
-Concept 3:
+Design 3:
 
-Concept 4:
+Design 4:
 
