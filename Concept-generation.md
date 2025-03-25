@@ -1,3 +1,4 @@
+# A. List of functions(User and designer perspective)
 | TEAM2 | Functions as per the user perspective | Functions as per the Designer perspective |
 |-------|---------------------------------------|-------------------------------------------|
 | 1     | Stamping                              | Stamping the logo                        |
