@@ -30,3 +30,6 @@
 ![b4c92619-eef7-4487-9df2-ec0344620ceb](https://github.com/user-attachments/assets/07a95003-c122-4fc2-8397-2622e3044cdc)
 
 ## E. Product architecture
+
+## Function Clustering
+![cluster](https://github.com/user-attachments/assets/0c0b5fa4-8553-47e9-9ca9-507ec08280a5)
