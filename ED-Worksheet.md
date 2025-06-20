@@ -1,1 +1,0 @@
-https://docs.google.com/spreadsheets/d/14C4q2LsAIAYQrGVTGlZRzSDrYe2v1nrd/edit?usp=sharinghttps://github.com/A-Division-Even-2024-25/Repo-02/wiki&ouid=100864007388581568239&rtpof=true&sd=true
